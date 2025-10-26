@@ -1,0 +1,11 @@
+{
+    "mappings": {
+        "properties": {
+            "geometry": {
+                "type": "geo_shape",
+                "tree": "quadtree",
+                "precision": "100m"
+            }
+        }
+    }
+}
